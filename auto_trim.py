@@ -1409,20 +1409,18 @@ def start_processing_ui():
                     json.dump(current_signature, sf, ensure_ascii=False, indent=2)
 
                 for idx, file in enumerate(files, 1):
-                    ep_start_ts = time.time()
                     out_piece_name = f"{idx}.mp4" if do_concat else f"{os.path.splitext(file)[0]}.mp4"
                     output_piece = os.path.join(trimmed_parts_dir, out_piece_name)
 
                     if resume_mode and os.path.exists(output_piece) and os.path.getsize(output_piece) > 1024:
                         log_msg(f"\n[{idx}/{len(files)}] Пропуск (уже готово): {file}")
-                        timer_state["encoded_count"] += 1
-                        timer_state["encoded_elapsed"] += (time.time() - ep_start_ts)
-                        timer_state["remaining_files"] -= 1
                         processed_files.append(out_piece_name)
                         timer_state["skipped_count"] += 1
                         set_progress(idx)
-                        timer_state["remaining_files"] -= 1
                         continue
+
+
+
                     if cancel_event.is_set():
                         raise InterruptedError("Отменено пользователем")
 
@@ -1584,13 +1582,17 @@ def start_processing_ui():
             root.after(0, finish_cancel)
 
         except Exception as e:
-            cleanup_temp_files(remove_final=True)
             err_str = str(e)
             def finish_error():
-                messagebox.showerror("Ошибка", f"Произошла ошибка:\n{err_str}\n\nВременные файлы очищены.")
+                messagebox.showerror(
+                    "Ошибка",
+                    f"Произошла ошибка:\n{err_str}\n\n"
+                    "Уже обработанные серии сохранены во временной папке — вы сможете продолжить работу после исправления."
+                )
                 root.destroy()
                 sys.exit(1)
             root.after(0, finish_error)
+
 
     threading.Thread(target=worker, daemon=True).start()
 
