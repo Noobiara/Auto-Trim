@@ -4,7 +4,7 @@
 
 ## Основные возможности
 * **Умный поиск заставки по эталонному кадру:** выберите конец заставки (или начало и конец, если перед опенингом есть вступление) на одной серии — программа найдёт и вырежет заставку во всём сезоне.
- <img width="450" alt="скрин 2" src="https://github.com/user-attachments/assets/6aaa7246-4c7f-4738-8975-a5ab959ef200" /> <img width="450"  alt="скрин 3" src="https://github.com/user-attachments/assets/ba721439-7323-44bf-a0d6-43cf651eda6c" />
+ <img width="400" alt="скрин 2" src="https://github.com/user-attachments/assets/6aaa7246-4c7f-4738-8975-a5ab959ef200" /> <img width="400"  alt="скрин 3" src="https://github.com/user-attachments/assets/ba721439-7323-44bf-a0d6-43cf651eda6c" />
 
 
 * **Обработка смены сезона:** если в новой серии заставка изменилась, программа поставит процесс на паузу и предложит задать новый эталон или пропустить серию.
