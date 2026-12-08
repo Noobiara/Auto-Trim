@@ -7,8 +7,9 @@
  <img width="450" alt="скрин 2" src="https://github.com/user-attachments/assets/6aaa7246-4c7f-4738-8975-a5ab959ef200" /> <img width="450"  alt="скрин 3" src="https://github.com/user-attachments/assets/ba721439-7323-44bf-a0d6-43cf651eda6c" />
 
 
-* **Обработка смены сезона:** если в новой серии заставка изменилась, программа поставит процесс на паузу и предложит задать новый эталон или пропустить серию.    <img width="450"  alt="скрин 5" src="https://github.com/user-attachments/assets/b0bca7b4-c05c-45b2-b484-053697234ca0" />
-<img width="450" alt="скрин 6" src="https://github.com/user-attachments/assets/e3cf795a-3217-4c6f-ac2f-d000239fd984" />
+* **Обработка смены сезона:** если в новой серии заставка изменилась, программа поставит процесс на паузу и предложит задать новый эталон или пропустить серию.
+* <img width="450"  alt="скрин 5" src="https://github.com/user-attachments/assets/b0bca7b4-c05c-45b2-b484-053697234ca0" />
+
 
 
 <img width="450"  alt="скрин 1" src="https://github.com/user-attachments/assets/5f33d18a-5075-40b3-80e4-41a2e86c96c8" />
